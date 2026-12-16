@@ -7,10 +7,10 @@ Deploy Truss enterprise signing certificates on Windows, macOS, and Linux using 
 | Truss Release Version | `v0.9.13` |
 | Common Name | `Truss Enterprise Root CA` |
 | Subject DN | `CN=Truss Enterprise Root CA,O=Truss Platform Inc.` |
-| SHA-1 Thumbprint | `D2564CAD02E60421E781C01393AD7CEC68226D2F` |
-| SHA-256 Fingerprint | `DB9AB050A3F014E46BCBADF9A8E4C90CBF2057F933F12125AAD9879C995C0557` |
-| Valid From (UTC) | `2026-12-16T14:45:21Z` |
-| Valid Until (UTC) | `2036-12-16T14:50:21Z` |
+| SHA-1 Thumbprint | `1B7415D697747375C04648C83C9AB7D1479111A9` |
+| SHA-256 Fingerprint | `B59B31A8AF7DD92FA244DEDAC2EE6CE53F4CFB4C596513C8E31092643E4D28C9` |
+| Valid From (UTC) | `2026-12-16T16:39:37Z` |
+| Valid Until (UTC) | `2036-12-16T16:44:37Z` |
 
 ## 1. Deploy Truss Certificate on Windows
 

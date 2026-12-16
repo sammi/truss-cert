@@ -3,7 +3,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 # Truss Enterprise Certificate Installer for Windows (v0.9.13)
-$ExpectedThumbprint = 'D2564CAD02E60421E781C01393AD7CEC68226D2F'
+$ExpectedThumbprint = '1B7415D697747375C04648C83C9AB7D1479111A9'
 $CertPath = Join-Path (Split-Path $PSScriptRoot -Parent) 'truss-enterprise-root.cer'
 $StorePath = "Cert:\LocalMachine\Root\$ExpectedThumbprint"
 
