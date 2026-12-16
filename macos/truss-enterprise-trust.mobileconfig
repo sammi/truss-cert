@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadCertificateFileName</key>
+			<string>truss-enterprise-root.cer</string>
+			<key>PayloadContent</key>
+			<data>MIIESTCCArGgAwIBAgIIGPHDckzXXKgwDQYJKoZIhvcNAQELBQAwQTEcMBoGA1UEChMTVHJ1c3MgUGxhdGZvcm0gSW5jLjEhMB8GA1UEAxMYVHJ1c3MgRW50ZXJwcmlzZSBSb290IENBMB4XDTI2MTIxNjE0NDUyMVoXDTM2MTIxNjE0NTAyMVowQTEcMBoGA1UEChMTVHJ1c3MgUGxhdGZvcm0gSW5jLjEhMB8GA1UEAxMYVHJ1c3MgRW50ZXJwcmlzZSBSb290IENBMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAuUS13JOWN+fS0vwb76HWnq6xwd/O90UVxf1goCbAuHAA3mE5ux1UXJPQDUpKQGW/itmNdMZ3S5na/VrSgdgD/8ZdNwX7hmNbhLcaXyiRCFx82kT5y53zB+299pN7qLAJy2rFqm/QRWhqgLh3TNcgUh6CKXRnNc1MFlpzUvBXGN/8+NwmPOAFRdY1kJNlV5XIiJpxqyP3QNI5278CHJMBLI34zM8Ybf+tqb5fI4N7Bm7f7b1ZqjvVebSoGYEliB06vUxfAog5kWTbY9vC4uznURETfUkAy86ofVDIDF6lGKXFSRh5v30H/Mbgbu2Q9o8hi29vprWw9If6/O5AkWI/4eHLmaKDNJJMX3VNHXZA6gci0Svtbwd8Au5YALtDgODZ6DLKLBzc9FuBk20faCfrXMkb1Ftv82/yKADAtIUwaplsOyrUBp0xcsByYhaAl/kOrtAmr3tspmpFaRKTBz0mrBPoiblXoiH8bCd4k9lMwHSybeya9x+IyIgH5IFYzkBNAgMBAAGjRTBDMA4GA1UdDwEB/wQEAwIBBjASBgNVHRMBAf8ECDAGAQH/AgEAMB0GA1UdDgQWBBRfzC78sX+Nd9VRYVRzp6N9CExjfTANBgkqhkiG9w0BAQsFAAOCAYEAcVNCqHV00mpCSGyQxw+h05eslTs+AVkxW3VNdqiNb0bdGKDK1166C50tKgml2VagJ8FGqVAguX6xDciXlXdzq7HZlfRk2use3sVvctKmur3mgwbPlzGN+M0P4Syi+GSQH86Zj9/6gT6FI82x1+I/crilN33JnmHhZuIqiPczxxwPYRUc8O5zslWfJSnbIJzqBRM06xjsV3JOJwsPIVn7pmI5UPwxql1l7WBiYyIJc3m//EvwDtU3Vo+JaFTVt3kCCNqLwDRwwBLuP1HUyBOA8Sf08xkms6fBT4ccJZ1MMZ0FXC4escN9OjnNa5oalmSGvlQ4kOEmZHS2NIeOFA+QS9tVzmN8tJ+68gxlld8716HTCli7Uc4KIkRRz3frygRt34qfo/RSUItrGesBUD40cXxAd9qror58lsNMqZKa2gNr5FLchFAjeOBS1OXD/zF5JRURRYTSJZ5avl81wm2tYB+TtYlNvfD5XFTQEkoaCob5pvIW+V53xMf1n61IJoka</data>
+			<key>PayloadDescription</key>
+			<string>Installs the Truss Enterprise Root Certificate (SHA-256: DB9AB050A3F014E46BCBADF9A8E4C90CBF2057F933F12125AAD9879C995C0557).</string>
+			<key>PayloadDisplayName</key>
+			<string>Truss Enterprise Root CA</string>
+			<key>PayloadIdentifier</key>
+			<string>io.truss-team.enterprise.trust.root</string>
+			<key>PayloadType</key>
+			<string>com.apple.security.root</string>
+			<key>PayloadUUID</key>
+			<string>10348606-4113-5240-B170-CB10088274A7</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Configures system trust for Truss Enterprise bundles (v0.9.13).</string>
+	<key>PayloadDisplayName</key>
+	<string>Truss Enterprise Root Trust (v0.9.13)</string>
+	<key>PayloadIdentifier</key>
+	<string>io.truss-team.enterprise.trust</string>
+	<key>PayloadOrganization</key>
+	<string>Truss</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>8F63EBD3-F370-59C4-9719-65879B5A9BA8</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
